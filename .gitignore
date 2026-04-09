@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+client/dist/
+server/dist/
+
+# Database (runtime data — not tracked)
+data/
+*.sqlite
+*.db
+
+# Uploaded / generated files (runtime)
+storage/uploads/*
+storage/templates/*
+storage/outputs/*
+
+# Keep directory structure via .gitkeep
+!storage/uploads/.gitkeep
+!storage/templates/.gitkeep
+!storage/outputs/.gitkeep
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
